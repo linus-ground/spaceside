@@ -6,7 +6,7 @@ This repository is used for distribution only. It contains no source code. Insta
 
 ## How it works
 
-SpaceSide remaps one key you choose (for example, the right Command key or the 한/영 key on a Korean keyboard) to Caps Lock on the keyboard you choose, using the macOS HID key mapping (`hidutil`). The macOS setting **Use the Caps Lock key to switch to and from ABC** then switches between ABC and your Korean input source.
+SpaceSide remaps one key you choose (for example, the right Command key or the Korean/English (Han/Yeong) key on a Korean keyboard) to Caps Lock on the keyboard you choose, using the macOS HID key mapping (`hidutil`). The macOS setting **Use the Caps Lock key to switch to and from ABC** then switches between ABC and your Korean input source.
 
 - No Accessibility, Input Monitoring, or system extension permissions are required. SpaceSide never sees what you type.
 - The mapping applies only to the keyboard you choose and is reapplied after restarts, sleep, and reconnecting the keyboard.
