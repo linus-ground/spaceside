@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SpaceSide update feed (Sparkle). Maintained by Distribution/release.sh; do not edit by hand. -->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>SpaceSide</title>
+    <link>https://linus-ground.github.io/spaceside/appcast.xml</link>
+    <language>en</language>
+    <!-- New releases are inserted directly below this line. -->
+  </channel>
+</rss>
