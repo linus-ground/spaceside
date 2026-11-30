@@ -6,5 +6,15 @@
     <link>https://linus-ground.github.io/spaceside/appcast.xml</link>
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
+    <item>
+      <title>SpaceSide 0.1.0</title>
+      <pubDate>Mon, 30 Nov 2026 14:36:20 GMT</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 26 or later.</p><ul><li>First release.</li><li>Choose a keyboard and press the key next to the space bar to use it as a Korean/English switch key. Try switching right away in the same window.</li><li>The key is remapped to Caps Lock on the chosen keyboard only, so the macOS setting &quot;Use the Caps Lock key to switch to and from ABC&quot; does the switching. No special permissions are required.</li><li>The mapping is reapplied after restarts, sleep, and reconnecting the keyboard, and removed when you quit SpaceSide.</li><li>The menu bar icon shows whether the switch key is on, off, or needs attention. SpaceSide tells you when the Caps Lock setting is off or when Karabiner-Elements is handling the keyboard.</li><li>Settings: open at login, language (Korean or English), automatic update checks, and diagnostics export.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/spaceside/releases/download/v0.1.0/SpaceSide-0.1.0.dmg" length="1123516" type="application/octet-stream" sparkle:edSignature="j7rVM6EVXxmHm++QEBVrMkpEd/TEKNu37nxQ3L5Bx1aJW98qb7vlvns2fOmIL4DMimpZlpYLTlPBeNeSeollAQ=="/>
+    </item>
   </channel>
 </rss>
