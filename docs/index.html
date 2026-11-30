@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpaceSide — Korean/English switch key for Mac</title>
+<meta name="description" content="SpaceSide turns the key next to your space bar into a Korean/English input switch key on macOS.">
+<style>
+  :root { --bg:#fbfbfa; --fg:#1d1d1f; --muted:#6e6e73; --line:#e5e5e7; --accent:#3343b4; --accent-fg:#fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161617; --fg:#f5f5f7; --muted:#a1a1a6; --line:#2c2c2e; --accent:#7d8cf0; --accent-fg:#fff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font: 16px/1.65 -apple-system, BlinkMacSystemFont, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 72px 20px 56px; }
+  img.icon { width: 96px; height: 96px; }
+  h1 { font-size: 34px; margin: 12px 0 4px; letter-spacing: -0.02em; }
+  .lead { color: var(--muted); margin: 0 0 28px; }
+  .btn { display:inline-block; background:var(--accent); color:var(--accent-fg); text-decoration:none;
+         padding: 11px 22px; border-radius: 10px; font-weight: 600; }
+  @media (prefers-color-scheme: dark) { .btn { background:#3343b4; } }
+  .req { color: var(--muted); font-size: 14px; margin-top: 12px; }
+  h2 { font-size: 18px; margin: 44px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); }
+  ol, ul { padding-left: 20px; margin: 0; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  code { font-size: 0.92em; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 48px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" alt="">
+  <h1>SpaceSide</h1>
+  <p class="lead">Use the key next to your space bar to switch between Korean and English on your Mac.
+     No special permissions, and it never sees what you type.</p>
+
+  <a class="btn" href="https://github.com/linus-ground/spaceside/releases/latest">Download the latest version</a>
+  <p class="req">Requires a Mac with Apple silicon (M1 or later) and macOS 26 or later.</p>
+
+  <h2>How it works</h2>
+  <p>SpaceSide remaps one key you choose — for example the right Command key, or the 한/영 key on a Korean keyboard —
+     to Caps Lock on the keyboard you choose. The macOS setting <strong>Use the Caps Lock key to switch to and from ABC</strong>
+     then switches between ABC and your Korean input source.</p>
+  <ul>
+    <li>No Accessibility, Input Monitoring, or system extension permissions</li>
+    <li>Applies only to the keyboard you choose, and comes back after restarts, sleep, and reconnecting the keyboard</li>
+    <li>Quit SpaceSide and the key returns to its original function</li>
+    <li>Lives in the menu bar; the icon shows whether the switch key is on, off, or needs attention</li>
+  </ul>
+
+  <h2>Installation</h2>
+  <ol>
+    <li>Download <code>SpaceSide-x.y.z.dmg</code> from the release page and open it.</li>
+    <li>Drag SpaceSide into the Applications folder, then launch it.</li>
+    <li>Choose your keyboard and press the key you want to use. Try switching right away in the same window.</li>
+    <li>Make sure <strong>Use the Caps Lock key to switch to and from ABC</strong> is on in System Settings &gt; Keyboard &gt; Text Input &gt; Input Sources &gt; Edit….
+        SpaceSide reminds you if it is off.</li>
+  </ol>
+
+  <h2>Good to know</h2>
+  <ul>
+    <li>The remapped key loses its original function while SpaceSide is running.</li>
+    <li>Caps Lock switching toggles between ABC and the last non-ABC input source you used.</li>
+    <li>Keyboards that Karabiner-Elements modifies are not affected. Turn off <strong>Modify events</strong> for that keyboard in Karabiner-Elements to use SpaceSide with it.</li>
+  </ul>
+
+  <h2>Updates</h2>
+  <p>SpaceSide checks for updates once a day. When a new version is available, choose <strong>Install Update</strong> and SpaceSide will download, verify, and install it, then relaunch.
+     You can also check manually from the menu bar icon. Your settings are preserved across updates.</p>
+
+  <h2>License</h2>
+  <p><a href="https://github.com/linus-ground/spaceside/blob/main/LICENSE.md">PolyForm Perimeter License 1.0.1</a>.
+     You may use and share SpaceSide for any purpose, including commercial use, except to provide others with a product that competes with SpaceSide.</p>
+
+  <footer>Update feed: <a href="appcast.xml">appcast.xml</a> · <a href="https://github.com/linus-ground/spaceside/releases">All releases</a></footer>
+</main>
+</body>
+</html>
