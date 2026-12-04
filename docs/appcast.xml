@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>SpaceSide 0.1.1</title>
+      <pubDate>Fri, 04 Dec 2026 11:04:12 GMT</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 26 or later.</p><ul><li>Set up more than one switch key: a different key for each keyboard, or several keys on one keyboard (up to 8). Add, change, or remove them in Settings → Key.</li><li>If one keyboard is not connected, the others keep working and the menu bar shows them as on.</li><li>The test step now explains why switching didn&#x27;t happen: whether the key still arrives unchanged (the mapping isn&#x27;t working on that keyboard) or arrives as Caps Lock without switching (check the macOS setting or tap the key briefly).</li><li>Your 0.1.0 settings are kept and moved to the new format automatically.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/spaceside/releases/download/v0.1.1/SpaceSide-0.1.1.dmg" length="1136940" type="application/octet-stream" sparkle:edSignature="Q0wPP7eq40UFyDMepVzjjQFygxS1MJtg5VxPSPjDTSiJa34XOWqsglk37Lc0JhzIaW9cdcKtmXBaCCMpll/bCQ=="/>
+    </item>
+    <item>
       <title>SpaceSide 0.1.0</title>
       <pubDate>Mon, 30 Nov 2026 14:36:20 GMT</pubDate>
       <sparkle:version>1</sparkle:version>
