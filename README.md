@@ -16,10 +16,8 @@ SpaceSide remaps one key you choose (for example, the right Command key or the K
 
 ## Requirements
 
-- A Mac with Apple silicon (M1 or later)
+- A Mac with Apple silicon or Intel
 - macOS 26 or later
-
-Intel-based Macs are not supported.
 
 ## Installation
 
