@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>SpaceSide 0.1.4</title>
+      <pubDate>Tue, 08 Dec 2026 17:01:20 GMT</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Requires macOS 26 or later. Works on Apple silicon and Intel Macs.</p><ul><li>Keyboards shared from another Mac (by a keyboard and mouse sharing app) are no longer listed, because their keys can&#x27;t be remapped on this Mac. SpaceSide now explains that you should set it up on the Mac the keyboard is actually connected to.</li><li>Fixed: a Karabiner-Elements virtual keyboard shared from another Mac made SpaceSide report that Karabiner-Elements was running on this Mac.</li><li>Fixed: on Intel MacBooks with a Touch Bar, “Built-in Keyboard” appeared twice. The Touch Bar is no longer listed.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/spaceside/releases/download/v0.1.4/SpaceSide-0.1.4.dmg" length="1381505" type="application/octet-stream" sparkle:edSignature="mYmk/c7SN8J7bSjxR3gd6LQa1PlxOgy2vjj2wdcpU2c+UWo7VVCoPSfqq360I+DT5qtlOxOpmLD0XnyUEhyEBg=="/>
+    </item>
+    <item>
       <title>SpaceSide 0.1.3</title>
       <pubDate>Tue, 08 Dec 2026 16:42:03 GMT</pubDate>
       <sparkle:version>4</sparkle:version>
